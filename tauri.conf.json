@@ -1,0 +1,1 @@
+{"productName":"Relay","identifier":"local.relay.workspace","build":{"frontendDist":"dist-work"},"app":{"windows":[{"title":"Relay","width":1160,"height":780,"minWidth":760,"minHeight":520}],"security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:"}}}
